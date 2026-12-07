@@ -1,25 +1,24 @@
 # Xuliang Yu · 喻旭亮
 
-Academic homepage for Xuliang Yu, Zhejiang University.
+Academic homepage of Xuliang Yu, Zhejiang University.
 
 **Website:** https://dingdongd.github.io/
 
-## Contents
+## Features
 
-- Bilingual English / Chinese profile
-- Research interests, publications, education and experience
-- PDF links for all 14 listed publications
-- Open-source projects
-- Responsive layout, light / dark themes, publication search and print styles
+Bilingual profile, light / dark themes, searchable publications, research experience, open-source projects and responsive / print layouts. This static site has no build dependencies. GitHub Pages serves the main branch root.
 
-## Edit
+## Update content
 
-`content.js` contains publications, PDF URLs and timeline entries. `index.html` contains the biography and page structure. `style.css` controls the presentation, and `app.js` handles language, theme and search.
+- content.js: publications, publisher PDF URLs, education, experience and projects.
+- index.html: biography, research focus and page structure.
+- style.css: layout and themes.
+- app.js: language switch, publication search and filtering.
 
-This is a static website. No build step or third-party frontend dependencies are required. GitHub Pages serves the `main` branch root.
+## Publication links
 
-## Papers
+The 14 publication entries use external publisher links only. No local paper PDFs or private CV files are uploaded. Thirteen entries have official PDF links: 11 IEEE Xplore, 1 ACM Digital Library and 1 ACL Anthology. IEEE / ACM access depends on the publisher and the visitor's institutional access.
 
-PDF entries link either to a paper copy in `papers/`, an open institutional / publisher repository, or IEEE Xplore's official PDF viewer. IEEE Xplore links may require institutional access. Links labeled as author manuscripts may differ in layout from the final version of record.
+HIMAS is listed in the ICCAD 2026 conference program. Its supplied manuscript DOI, 10.1145/3831252.3833960, returned DOI Not Found when checked on 2026-12-08. The entry is marked PDF pending publication, with a conference-program link, until a working publisher link is available.
 
-All paper copyrights remain with their respective rights holders. Repository source and paper files are not granted a blanket redistribution license.
+DentalVoice author position follows the final ACL publication record (third author). Other author roles follow the supplied CV.

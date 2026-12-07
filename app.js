@@ -19,14 +19,15 @@
       if(p.short&&p.title.startsWith(p.short+':')){title.append(element('strong','',p.short+':'),document.createTextNode(p.title.slice(p.short.length+1)));}else title.textContent=p.title;
       const meta=element('div','paper-meta');meta.append(element('span','',tr(p.role)));
       if(p.pdf){
-        const pdf=link(p.pdf,p.pdfKind==='publisher'?tr(['PDF · IEEE','PDF · IEEE']):'PDF');
+        const pdf=link(p.pdf,p.pdfKind==='publisher'?'PDF · '+p.publisher:'PDF');
         pdf.setAttribute('aria-label',p.title+' — PDF');
         pdf.title=tr(p.pdfKind==='publisher'?['Publisher PDF; institutional access may be required','出版社 PDF，可能需要机构访问权限']:p.pdfKind==='manuscript'?['Author manuscript PDF','作者稿 PDF']:['Read paper PDF','阅读论文 PDF']);
         meta.append(pdf);
         if(p.pdfKind==='publisher')meta.append(element('span','access-note',tr(['Access may be required','可能需要访问权限'])));
       }
+      if(p.pdfPending)meta.append(element('span','pdf-pending',tr(['PDF pending publication','PDF 待发布'])));
       if(p.doi)meta.append(link('https://doi.org/'+p.doi,'DOI'));
-      else if(p.publication)meta.append(link(p.publication,tr(['Publication','出版记录'])));
+      else if(p.publication)meta.append(link(p.publication,tr(p.program?['Conference program','会议议程']:['Publication','出版记录'])));
       if(p.code)meta.append(link(p.code,tr(['Code','代码'])));
       body.append(title,meta);item.append(venue,body);$('#papers').append(item);
     });

@@ -1,4 +1,4 @@
-// Academic content and verified paper links.
+// Publication records and external publisher PDF links only.
 const siteContent = {
   "publications": [
     {
@@ -11,8 +11,9 @@ const siteContent = {
         "First author",
         "第一作者"
       ],
-      "pdf": "papers/himas-iccad2026.pdf",
-      "pdfKind": "manuscript"
+      "pdfPending": true,
+      "publication": "https://confcats-event-sessions.s3.us-east-1.amazonaws.com/iccad26/uploads/ICCAD_2026_Program_v19.pdf#page=41",
+      "program": true
     },
     {
       "title": "BioAP: A Bidirectional Digital-Slope ADC-Based In-Memory Architecture for Output-Aware Point Cloud Feature Computation",
@@ -24,8 +25,10 @@ const siteContent = {
         "Co-first & co-corresponding author",
         "共同第一 / 共同通讯作者"
       ],
-      "pdf": "papers/bioap-iseda2026.pdf",
-      "pdfKind": "manuscript"
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11751450",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
+      "doi": "10.1109/ISEDA70083.2026.11751450"
     },
     {
       "title": "RAMP: An RRAM-Based Compute-in-memory Architecture for mmWave Radar Point Cloud Generation",
@@ -39,6 +42,7 @@ const siteContent = {
       ],
       "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11751411",
       "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/ISEDA70083.2026.11751411"
     },
     {
@@ -52,6 +56,7 @@ const siteContent = {
       ],
       "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11761984",
       "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/AICAS69579.2026.11761984"
     },
     {
@@ -66,6 +71,7 @@ const siteContent = {
       ],
       "pdf": "https://aclanthology.org/2026.emnlp-main.2248.pdf",
       "pdfKind": "open",
+      "publisher": "ACL",
       "publication": "https://aclanthology.org/2026.emnlp-main.2248/"
     },
     {
@@ -78,8 +84,9 @@ const siteContent = {
         "First author",
         "第一作者"
       ],
-      "pdf": "papers/fekan-dac2025.pdf",
-      "pdfKind": "manuscript",
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11132687",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/DAC63849.2025.11132687"
     },
     {
@@ -92,8 +99,9 @@ const siteContent = {
         "Co-first author",
         "共同第一作者"
       ],
-      "pdf": "papers/mambaopu-dac2025.pdf",
-      "pdfKind": "manuscript",
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11132895",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/DAC63849.2025.11132895"
     },
     {
@@ -107,6 +115,7 @@ const siteContent = {
       ],
       "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10888306",
       "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/ICASSP49660.2025.10888306"
     },
     {
@@ -118,8 +127,9 @@ const siteContent = {
         "Second author",
         "第二作者"
       ],
-      "pdf": "https://livrepository.liverpool.ac.uk/3184422/1/IEEE_Sensors_Journal_2024.pdf",
-      "pdfKind": "manuscript",
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10684053",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/JSEN.2024.3459085"
     },
     {
@@ -132,8 +142,10 @@ const siteContent = {
         "First author",
         "第一作者"
       ],
-      "pdf": "papers/aesha-iccad2024.pdf",
-      "pdfKind": "manuscript"
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3676536.3676660",
+      "pdfKind": "publisher",
+      "publisher": "ACM",
+      "doi": "10.1145/3676536.3676660"
     },
     {
       "title": "An SRAM Compute-In-Memory Macro Based on Direct Coupling SAR ADC and DAC Reuse",
@@ -146,6 +158,7 @@ const siteContent = {
       ],
       "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10558176",
       "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/ISCAS58744.2024.10558176"
     },
     {
@@ -157,8 +170,9 @@ const siteContent = {
         "Second author",
         "第二作者"
       ],
-      "pdf": "https://livrepository.liverpool.ac.uk/3180672/1/IEEE_TRS_2024.pdf",
-      "pdfKind": "manuscript",
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10522821",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
       "doi": "10.1109/TRS.2024.3398127"
     },
     {
@@ -171,8 +185,10 @@ const siteContent = {
         "第一作者"
       ],
       "code": "https://github.com/DingdongD/SIMFNet",
-      "pdf": "papers/simfnet-grsl2023.pdf",
-      "pdfKind": "publisher-copy"
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10147744",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
+      "doi": "10.1109/LGRS.2023.3284395"
     },
     {
       "title": "A Novel Potential Drowning Detection System Based on Millimeter-Wave Radar",
@@ -183,8 +199,10 @@ const siteContent = {
         "First author · Oral presentation",
         "第一作者 · 口头报告"
       ],
-      "pdf": "papers/drowning-icarcv2022.pdf",
-      "pdfKind": "publisher-copy"
+      "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10004245",
+      "pdfKind": "publisher",
+      "publisher": "IEEE",
+      "doi": "10.1109/ICARCV57592.2022.10004245"
     }
   ],
   "education": [
