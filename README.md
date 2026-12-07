@@ -1,4 +1,4 @@
-# Xuliang Yu · 喻旭亮
+# Xuliang Yu
 
 Academic homepage of Xuliang Yu, Zhejiang University.
 
@@ -6,14 +6,14 @@ Academic homepage of Xuliang Yu, Zhejiang University.
 
 ## Features
 
-Bilingual profile, light / dark themes, searchable publications, research experience, open-source projects and responsive / print layouts. This static site has no build dependencies. GitHub Pages serves the main branch root.
+English-only profile with Times New Roman typography, light / dark themes, searchable publications, research experience, open-source projects and responsive / print layouts. This static site has no build dependencies. GitHub Pages serves the main branch root.
 
 ## Update content
 
 - content.js: publications, publisher PDF URLs, education, experience and projects.
 - index.html: biography, research focus and page structure.
 - style.css: layout and themes.
-- app.js: language switch, publication search and filtering.
+- app.js: theme switch, publication search and filtering.
 
 ## Publication links
 
