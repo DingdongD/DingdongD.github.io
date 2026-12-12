@@ -30,7 +30,7 @@
       body.append(title,meta);item.append(venue,body);$('#papers').append(item);
     });
     if(!papers.length)$('#papers').append(element('p','empty','No publications match your search. Try another title, venue or year.'));
-    $('#paper-count').textContent=`${papers.length} publications`;
+    $('#paper-count').textContent=`${papers.length} publication${papers.length===1?"":"s"}`;
   }
   function renderTimeline(id,items){
     const container=$(id);container.replaceChildren();
@@ -47,5 +47,5 @@
   window.addEventListener('beforeprint',()=>renderPapers(true));window.addEventListener('afterprint',()=>renderPapers());
   const saved=read('xy-theme');setTheme(saved==='dark'?'dark':'light');
   renderPapers();renderTimeline('#education-list',siteContent.education);renderTimeline('#experience-list',siteContent.experience);renderProjects();
-  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){document.querySelectorAll('.topbar nav a').forEach(a=>{const active=a.hash==='#'+entry.target.id;a.classList.toggle('current',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('main>section[id]').forEach(section=>observer.observe(section));}
+  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting&&!document.querySelector('dialog[open]')){document.querySelectorAll('.topbar nav a').forEach(a=>{const active=a.hash==='#'+entry.target.id;a.classList.toggle('current',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('#town,main>section[id]').forEach(section=>observer.observe(section));}
 })();

@@ -6,6 +6,8 @@ Academic homepage of Xuliang Yu, Zhejiang University.
 
 ## Features
 
+Explore a sunny pixel town with the arrow keys, WASD, or touch. Walk to a door or select a building to read the corresponding section, and press Escape to return. The navigation and scrolling page also provide direct access to the complete academic profile.
+
 English-only profile with Times New Roman typography, light / dark themes, searchable publications, research experience, open-source projects and responsive / print layouts. This static site has no build dependencies. GitHub Pages serves the main branch root.
 
 ## Update content
@@ -13,6 +15,7 @@ English-only profile with Times New Roman typography, light / dark themes, searc
 - content.js: publications, publisher PDF URLs, education, experience and projects.
 - index.html: biography, research focus and page structure.
 - style.css: layout and themes.
+- town.js: original player sprite, navigation, collision grid and building dialogs.
 - app.js: theme switch, publication search and filtering.
 
 ## Publication links

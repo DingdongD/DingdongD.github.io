@@ -5,22 +5,47 @@
   <title>Xuliang Yu | Academic Homepage</title>
   <meta name="description" content="Xuliang Yu, Ph.D. student at Zhejiang University. Research on efficient edge AI, compute-in-memory architectures, point cloud acceleration and mmWave radar.">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=e18776828d12">
-  <script src="content.js?v=3c25a3a7fbd2" defer></script><script src="app.js?v=9f700ebbfc40" defer></script>
+  <link rel="icon" href="pack.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=191842c5e833">
+  <script src="content.js?v=3c25a3a7fbd2" defer></script><script src="app.js?v=b6ecbe773539" defer></script>
+  <script src="town.js?v=4a818103b79e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="topbar-inner">
-  <a class="wordmark" href="#about">XY<span> / </span>Research</a>
+  <a class="wordmark" href="#town"><img src="pack.svg" width="34" height="36" alt="">Xuliang Yu</a>
   <nav aria-label="Main navigation">
-    <a href="#about">About</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#opensource">Open source</a>
+    <a class="current" href="#town">Town map</a><a href="#about">About</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#opensource">Open source</a>
   </nav>
   <div class="controls"><button id="theme" aria-label="Switch to dark theme" title="Switch theme"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M20.8 13.4A8.6 8.6 0 0 1 10.6 3.2a8.7 8.7 0 1 0 10.2 10.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+
 </div></header>
+<section id="town" aria-label="Explore Xuliang Yu's town">
+  <div class="view" tabindex="0" aria-label="Town map. Use the arrow keys or W A S D to walk, or select a destination." aria-describedby="instructions">
+    <div class="world">
+      <img class="terrain" alt="A sunny village with a house, research lab, library and workshop by a river." draggable="false" src="town.webp" width="1774" height="887" fetchpriority="high">
+      <a class="place home" href="#about" style="--x:24.6%;--y:3.8%;--w:19%;--h:31%"><span>About me</span></a>
+      <a class="place lab" href="#research" style="--x:70.5%;--y:3.8%;--w:25%;--h:31%"><span>Research lab</span></a>
+      <a class="place library" href="#publications" style="--x:25.4%;--y:54%;--w:22%;--h:29%"><span>Publications</span></a>
+      <a class="place shop" href="#opensource" style="--x:66.6%;--y:54%;--w:26%;--h:29%"><span>Open source</span></a>
+      <div id="traveler" aria-hidden="true"><div class="shadow"></div><canvas width="24" height="30"></canvas><span class="hello">Hi, I’m Xuliang!</span></div>
+      <div class="target" hidden></div>
+    </div>
+  </div>
+  <div class="gamebar">
+    <div id="instructions"><span class="desktop"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> Move <b>·</b> <kbd>Enter</kbd> Interact <b>·</b></span> <span>Click or tap a building</span></div>
+    <div class="pad" aria-label="Movement controls"><button data-dir="left" aria-label="Walk left">◀</button><button data-dir="up" aria-label="Walk up">▲</button><button data-dir="down" aria-label="Walk down">▼</button><button data-dir="right" aria-label="Walk right">▶</button></div>
+    <a class="leave" href="#about">Academic profile <span>↓</span></a>
+  </div>
+  <div id="hint" role="status" hidden></div>
+</section>
+<dialog aria-labelledby="destination">
+  <div class="room-bar"><strong id="destination"></strong><button id="return">Back to town ×</button></div>
+  <div id="room"></div>
+</dialog>
 <div class="layout">
-<aside class="profile" aria-label="Profile">
-  <div class="portrait" aria-hidden="true"><span>XY</span><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="72"/><path d="M0 100h200M100 0v200M28 28l144 144M28 172 172 28"/></svg></div>
+<aside id="profile" class="profile" aria-label="Profile">
+  <img class="portrait" src="ash.png" alt="Pixel portrait of Ash Ketchum" width="112" height="112">
   <h1>Xuliang Yu</h1>
   <p class="role">Ph.D. Student</p>
   <p class="affiliation">College of Information Science & Electronic Engineering</p>
@@ -35,7 +60,7 @@
 <main id="main">
   <section class="intro section" id="about">
     <p class="eyebrow">EFFICIENT INTELLIGENCE AT THE EDGE</p>
-    <h2 class="intro-title">Bridging algorithms<br>and silicon.</h2>
+    <h2 class="intro-title">Bridging algorithms and silicon.</h2>
     <p class="lead">I am a Ph.D. student at Zhejiang University, working on <strong>energy-efficient AI architectures</strong> and <strong>algorithm–hardware co-design</strong>. My research connects multimodal perception with efficient computation, from radar signals and 3D point clouds to edge AI systems.</p>
     <p class="body-copy">I focus on heterogeneous SRAM/RRAM compute-in-memory, hardware-aware quantization, and efficient deployment of multimodal models. I have also worked with HKUST & ACCESS on depth completion and heterogeneous CPU/NPU inference.</p>
     <div class="interest-tags"><span>Compute-in-Memory</span><span>Edge AI</span><span>3D Perception</span><span>mmWave Radar</span></div>
@@ -62,7 +87,7 @@
     <li><span>Undergraduate Academic Excellence Scholarships</span><span class="muted">Four consecutive years</span></li>
     <li><span>National College Student Mathematical Modeling Competition</span><span class="muted">Second Prize</span></li>
   </ul></section>
-  <section class="contact section"><div><p class="eyebrow">LET’S CONNECT</p><h2>Interested in efficient AI systems?</h2><p>I welcome conversations on AI accelerators, in-memory computing and multimodal perception.</p></div><a href="mailto:xuliang_0912@zju.edu.cn" class="contact-button">Get in touch</a></section>
+  <section id="contact" class="contact section"><div><p class="eyebrow">LET’S CONNECT</p><h2>Interested in efficient AI systems?</h2><p>I welcome conversations on AI accelerators, in-memory computing and multimodal perception.</p></div><a href="mailto:xuliang_0912@zju.edu.cn" class="contact-button">Get in touch</a></section>
   <footer><span>© 2026 Xuliang Yu</span><span>Last updated December 2026</span></footer>
 </main></div>
 </body></html>
