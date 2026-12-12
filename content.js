@@ -189,7 +189,7 @@ const siteContent = {
       "date": "2017.09 – 2021.06",
       "title": "Taiyuan University of Technology",
       "subtitle": "B.Eng. in Electronic Information",
-      "description": "College of Information and Computer"
+      "description": "College of Information and Computer · Ranked 1st in my major (1/69)"
     }
   ],
   "experience": [
