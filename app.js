@@ -48,5 +48,19 @@
   window.addEventListener('beforeprint',()=>renderPapers(true));window.addEventListener('afterprint',()=>renderPapers());
   const saved=read('xy-theme');setTheme(saved==='dark'?'dark':'light');
   renderPapers();renderTimeline('#education-list',siteContent.education);renderTimeline('#experience-list',siteContent.experience);renderProjects();
+  // Keep replay data off the critical path for the town and the publication list.
+  const preview=$('.flow-preview');
+  function loadPreview(){
+    const script=element('script');
+    script.src=preview.dataset.file;
+    script.onerror=()=>{preview.replaceChildren(link('hilbertflow.html','Open the 3D demo ↗'));};
+    document.head.append(script);
+  }
+  if('IntersectionObserver' in window){
+    const loader=new IntersectionObserver(entries=>{
+      if(entries.some(e=>e.isIntersecting)){loader.disconnect();loadPreview();}
+    },{rootMargin:'180px'});
+    loader.observe(preview);
+  }else loadPreview();
   if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting&&!document.querySelector('dialog[open]')){document.querySelectorAll('.topbar nav a').forEach(a=>{const active=a.hash==='#'+entry.target.id;a.classList.toggle('current',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('#town,main>section[id]').forEach(section=>observer.observe(section));}
 })();

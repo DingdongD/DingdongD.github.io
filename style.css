@@ -111,3 +111,33 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){.pad button{min-width:33px}.leave{font-size:.85rem}.topbar nav a{font-size:.72rem}.section-label{display:none}.filters button{padding:4px}}
 @media print{#town,dialog,.portrait{display:none!important}.layout{display:block;padding:0}.profile{position:static}.project,.contact,.cv-button{box-shadow:none;border:1px solid #aaa}.section-heading h2:before{display:none}.section-heading h2{font-size:13pt}.paper h3{font-size:10pt}.intro-title{font-size:19pt!important}}
+
+/* The interactive project moves with the Open source section into the workshop. */
+.flow-card{display:grid;grid-template-columns: minmax(0, .94fr) minmax(0,1.26fr);border:2px solid var(--text);background:var(--surface);box-shadow:2px 2px var(--text);border-radius:7px;overflow:hidden;margin-bottom:20px;container-type:inline-size}
+.flow-copy{padding:22px;align-self:center}
+.flow-copy .eyebrow{font-size:.69rem;letter-spacing:1.4px;margin:0 0 7px}
+.flow-copy h3{font-size:1.47rem;letter-spacing:-.6px;margin:0;line-height:1.25;overflow-wrap:anywhere}
+.flow-copy h3 a{color:var(--text)}
+.flow-copy p:not(.eyebrow){color:var(--muted);font-size:1rem;margin:12px 0 16px;line-height:1.5}
+.flow-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-weight:bold;font-size:.955rem}
+.flow-links a:first-child{background:var(--accent);color:var(--bg);padding:7px 13px;border-radius:5px}
+.flow-copy small{display:block;margin-top:11px;font-size:.82rem;color:var(--muted);line-height:1.3}
+.flow-preview{background:radial-gradient(ellipse at 50% 44%,#163a4a,#0a1c2b 78%);color:#effefa;display:grid;grid-template-rows:auto minmax(195px,1fr) auto auto;position:relative;min-width:0;font-size:.88rem;font-variant-numeric:tabular-nums}
+.flow-preview>a{color:#8effd7;margin:auto;padding:20px}
+.flow-label,.flow-key,.flow-player{display:flex;align-items:center;gap:12px}
+.flow-label{justify-content:space-between;padding:10px 14px 0}
+#flow-stat{color:#8ffada}
+#flow-cloud{width:100%;height:100%;min-width:0;min-height:0;display:block;cursor:grab;touch-action:pan-y}
+#flow-cloud:active{cursor:grabbing}
+.flow-key{justify-content:center;gap:20px;margin-bottom:7px;font-size:.82rem}
+.flow-key span::before{display:inline-block;width:9px;height:9px;content:"";margin-right:5px;border-radius:50%;background:#4dffba}
+.flow-key span:nth-child(2)::before{background:#73a1c7}
+.flow-key span:last-child::before{background:#ffd269}
+.flow-player{border-top:1px solid #385260;padding:9px 13px;background:#102839}
+.flow-player button{font-size:.87rem;font-weight:bold;border:0;background:#96f4cf;color:#092131;border-radius:4px;padding:4px;width:68px;line-height:1.6}
+.flow-player input{flex:1;min-width:32px;width:0;accent-color:#7ef0c6;cursor:pointer}
+.flow-player button:focus-visible,.flow-player input:focus-visible{outline-color:#fee5a0}
+#flow-round{min-width:58px;text-align:right;white-space:nowrap}
+@container (max-width:620px){.flow-copy,.flow-preview{grid-column:1/-1}.flow-copy{padding:16px}.flow-copy p:not(.eyebrow){margin:8px 0 12px}.flow-preview{grid-template-rows:auto 210px auto auto}.flow-player,.flow-label{gap:6px;padding-inline:10px}.flow-label{font-size:.8rem}}
+@container (max-width:400px){.flow-preview{grid-template-rows:auto 175px auto auto}.flow-copy{padding:13px}.flow-copy p:not(.eyebrow){line-height:1.36;font-size:.94rem}.flow-copy small{margin-top:8px}}
+@media print{.flow-preview{display:none}.flow-card{display:block;break-inside:avoid;box-shadow:none;border:1px solid #999}.flow-copy{padding:10px}.flow-links a:first-child{background:none;color:#164c7b;padding:0}}

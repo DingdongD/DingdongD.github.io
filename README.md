@@ -19,6 +19,10 @@ English-only profile with Times New Roman typography, light / dark themes, searc
 - town.js: original player sprite, navigation, collision grid and building dialogs.
 - app.js: theme switch, publication search and filtering.
 
+## RKNN-HilbertFlow
+
+The [3D demo](hilbertflow.html) adapts [RKNN-HilbertFlow](https://github.com/DingdongD/RKNN-HilbertFlow/tree/aa209c179dabfdaa70fc5cff04375ae6e3905de8). The project license is included in the demo and preview source. The lazy-loaded office.js preview renders a subset of Office 29 using replayed selections and partition updates. The full demo includes three S3DIS scenes, saved segmentation predictions and recorded RK3588 measurements. It runs locally in the browser without a live inference service.
+
 ## Publication links
 
 The 15 publication entries use external publisher links only. No paper PDFs are hosted in this repository. Thirteen entries have official PDF links: 11 IEEE Xplore, 1 ACM Digital Library and 1 ACL Anthology. IEEE / ACM access depends on the publisher and the visitor's institutional access.

@@ -6,8 +6,8 @@
   <meta name="description" content="Xuliang Yu, Ph.D. student at Zhejiang University. Research on efficient edge AI, compute-in-memory architectures, point cloud acceleration and mmWave radar.">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="pack.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=191842c5e833">
-  <script src="content.js?v=d6aceb747294" defer></script><script src="app.js?v=3f55cb984266" defer></script>
+  <link rel="stylesheet" href="style.css?v=5eb42de0c882">
+  <script src="content.js?v=d6aceb747294" defer></script><script src="app.js?v=39589726a878" defer></script>
   <script src="town.js?v=4a818103b79e" defer></script>
 </head>
 <body>
@@ -80,7 +80,31 @@
   </section>
   <section class="section" id="education"><div class="section-heading"><h2>Education</h2></div><div id="education-list" class="timeline"></div></section>
   <section class="section" id="experience"><div class="section-heading"><h2>Research & industry experience</h2></div><div id="experience-list" class="timeline"></div></section>
-  <section class="section" id="opensource"><div class="section-heading"><h2>Open source</h2><a class="text-link" href="https://github.com/DingdongD?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></div><div id="project-list" class="project-grid"></div></section>
+  <section class="section" id="opensource"><div class="section-heading"><h2>Open source</h2><a class="text-link" href="https://github.com/DingdongD?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories</a></div>
+    <article id="hilbertflow" class="flow-card">
+      <div class="flow-copy">
+        <p class="eyebrow">3D POINT CLOUDS · RK3588</p>
+        <h3><a href="https://github.com/DingdongD/RKNN-HilbertFlow" target="_blank" rel="noopener noreferrer">RKNN-HilbertFlow</a></h3>
+        <p>See how HilbertFlow skips distance checks without changing the points selected by farthest point sampling. Explore semantic segmentation in three indoor scenes.</p>
+        <div class="flow-links">
+          <a href="hilbertflow.html" target="_blank" rel="noopener noreferrer">Open 3D demo ↗</a>
+          <a href="https://github.com/DingdongD/RKNN-HilbertFlow" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+        <small>Recorded replay and RK3588 benchmarks</small>
+      </div>
+      <div class="flow-preview" data-file="office.js?v=579e16136600" role="group" aria-label="HilbertFlow sampling replay">
+        <div class="flow-label"><span>S3DIS · Office 29</span><span id="flow-stat">502,947 points</span></div>
+        <canvas id="flow-cloud" aria-label="3D office point cloud. Drag to rotate the view.">Open the 3D demo to explore the point cloud.</canvas>
+        <div class="flow-key"><span>Update</span><span>Skip</span><span>Selected</span></div>
+        <div class="flow-player">
+          <button id="flow-play" type="button" disabled>Load</button>
+          <input type="range" min="1" max="256" value="40" disabled id="flow-scrub" aria-label="Sampling round">
+          <span id="flow-round">40 / 256</span>
+        </div>
+      </div>
+    </article>
+    <div id="project-list" class="project-grid"></div>
+  </section>
   <section class="section honors" id="honors"><div class="section-heading"><h2>Honors & awards</h2></div><ul>
     <li><span>Outstanding Graduate Student, Zhejiang University</span><span class="muted">Five consecutive years, 2021–2026</span></li>
     <li><span>Merit Student, Zhejiang University</span><span class="muted">2021–2022</span></li>
