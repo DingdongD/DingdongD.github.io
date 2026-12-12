@@ -2,6 +2,15 @@
 const siteContent = {
   "publications": [
     {
+      "title": "CurveExit: Hilbert-Guided Curve-to-Bit Pruning for Fast and Faithful Farthest Point Sampling",
+      "short": "CurveExit",
+      "venue": "AAAI",
+      "year": 2027,
+      "category": "perception",
+      "role": "First author · CCF-A",
+      "pdfPending": true
+    },
+    {
       "title": "HIMAS: A Heterogeneous SRAM-RRAM In-Memory Accelerator for Scale-Adaptive PointKAN Inference",
       "short": "HIMAS",
       "venue": "ICCAD",
