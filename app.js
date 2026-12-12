@@ -4,6 +4,8 @@
   const read = key => {try{return localStorage.getItem(key);}catch{return null;}};
   const save = (key,value) => {try{localStorage.setItem(key,value);}catch{/* Preferences are optional. */}};
   let filter = 'all';
+  const total = siteContent.publications.length;
+  $('.place.library span').textContent = `Publications (${total})`;
   const element = (tag,className,text) => {const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;};
   const link = (url,text) => {const node=element('a','',text);node.href=url;node.target='_blank';node.rel='noopener noreferrer';return node;};
   function renderPapers(ignoreFilters=false){
@@ -19,9 +21,8 @@
       if(p.pdf){
         const pdf=link(p.pdf,p.pdfKind==='publisher'?'PDF · '+p.publisher:'PDF');
         pdf.setAttribute('aria-label',p.title+' — PDF');
-        pdf.title=p.pdfKind==='publisher'?'Publisher PDF; institutional access may be required':p.pdfKind==='manuscript'?'Author manuscript PDF':'Read paper PDF';
+        pdf.title=p.pdfKind==='publisher'?`Open PDF on ${p.publisher}`:'Read paper PDF';
         meta.append(pdf);
-        if(p.pdfKind==='publisher')meta.append(element('span','access-note','Access may be required'));
       }
       if(p.pdfPending)meta.append(element('span','pdf-pending','PDF pending publication'));
       if(p.doi)meta.append(link('https://doi.org/'+p.doi,'DOI'));
@@ -30,7 +31,8 @@
       body.append(title,meta);item.append(venue,body);$('#papers').append(item);
     });
     if(!papers.length)$('#papers').append(element('p','empty','No publications match your search. Try another title, venue or year.'));
-    $('#paper-count').textContent=`${papers.length} publication${papers.length===1?"":"s"}`;
+    const count = papers.length === total ? total : `${papers.length} of ${total}`;
+    $('#paper-count').textContent = `${count} publication${total===1?'':'s'}`;
   }
   function renderTimeline(id,items){
     const container=$(id);container.replaceChildren();
