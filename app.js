@@ -45,7 +45,6 @@
   $('#theme').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
   document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});renderPapers();}));
   $('#paper-search').addEventListener('input',()=>renderPapers());
-  $('#print').addEventListener('click',()=>window.print());
   window.addEventListener('beforeprint',()=>renderPapers(true));window.addEventListener('afterprint',()=>renderPapers());
   const saved=read('xy-theme');setTheme(saved==='dark'?'dark':'light');
   renderPapers();renderTimeline('#education-list',siteContent.education);renderTimeline('#experience-list',siteContent.experience);renderProjects();
