@@ -8,7 +8,10 @@
   <link rel="icon" href="pack.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=e2d3641ed239">
   <script src="content.js?v=c61c20c5a2e1" defer></script><script src="app.js?v=53ce56bdc7a0" defer></script>
-  <script src="town.js?v=4a818103b79e" defer></script>
+  <link rel="stylesheet" href="meadow.css?v=e1a13d5515ec">
+  <script src="meadow-art.js?v=d4c154a236e4" defer></script>
+  <script src="meadow.js?v=a5cf617ad2a2" defer></script>
+  <script src="town.js?v=97167513ad2d" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,6 +27,8 @@
   <div class="view" tabindex="0" aria-label="Town map. Use the arrow keys or W A S D to walk, or select a destination." aria-describedby="instructions">
     <div class="world">
       <img class="terrain" alt="A sunny village with a house, research lab, library and workshop by a river." draggable="false" src="town.webp" width="1774" height="887" fetchpriority="high">
+      <img class="wildGrass north" alt="" draggable="false">
+      <img class="wildGrass south" alt="" draggable="false">
       <a class="place home" href="#about" style="--x:24.6%;--y:3.8%;--w:19%;--h:31%"><span>About me</span></a>
       <a class="place lab" href="#research" style="--x:70.5%;--y:3.8%;--w:25%;--h:31%"><span>Research lab</span></a>
       <a class="place library" href="#publications" style="--x:25.4%;--y:54%;--w:22%;--h:29%"><span>Publications</span></a>
@@ -33,7 +38,10 @@
     </div>
   </div>
   <div class="gamebar">
-    <div id="instructions"><span class="desktop"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> Move <b>·</b> <kbd>Enter</kbd> Interact <b>·</b></span> <span>Click or tap a building</span></div>
+    <div id="instructions"><span class="desktop"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> Move <b>·</b> Tap a building</span>
+      <button id="exploreGrass">Explore grass</button>
+      <button id="myPets"><img class="ballIcon" alt=""> My pets <span id="teamSize">1/6</span></button>
+    </div>
     <div class="pad" aria-label="Movement controls"><button data-dir="left" aria-label="Walk left">◀</button><button data-dir="up" aria-label="Walk up">▲</button><button data-dir="down" aria-label="Walk down">▼</button><button data-dir="right" aria-label="Walk right">▶</button></div>
     <a class="leave" href="#about">Academic profile <span>↓</span></a>
   </div>
@@ -42,6 +50,30 @@
 <dialog aria-labelledby="destination">
   <div class="room-bar"><strong id="destination"></strong><button id="return">Back to town ×</button></div>
   <div id="room"></div>
+</dialog>
+<dialog id="meadow" aria-labelledby="meadowTitle">
+  <header><strong id="meadowTitle">Wild encounter</strong><span id="round"></span><button id="leaveFight">Run away ↗</button></header>
+  <div id="battle">
+    <div class="battleScene">
+      <canvas id="field" width="360" height="156" aria-hidden="true"></canvas>
+      <div class="plate" id="foe" aria-label="Wild pet"><strong></strong><em></em><div>HP <span></span></div><div class="meter"><i></i></div></div>
+      <div class="plate" id="ally" aria-label="Your pet"><strong></strong><em></em><div>HP <span></span></div><div class="meter"><i></i></div></div>
+    </div>
+    <p id="line" role="status"></p>
+    <div id="moves">
+      <button id="skill"><strong id="skillName"></strong><small id="skillType"></small></button>
+      <button id="soft"><strong>Soft Strike</strong><small>Leaves ≥ 1 HP</small></button>
+      <button id="throw"><strong><img class="ballIcon" alt=""> Field Ball</strong><small id="odds"></small></button>
+    </div>
+    <div id="finish" hidden><button id="recruit">Set as lead</button><button id="resume">Back to town</button></div>
+  </div>
+  <div id="guide" hidden>
+    <p>Choose a partner. Walk through tall grass to find wild pets.</p>
+    <div id="roster"></div>
+    <p>Leaf beats Water, Water beats Fire, Fire beats Leaf.<br>Rock beats Spark, Spark beats Wind, Wind beats Rock.</p>
+    <small>Catch at 25 HP or less for a sure catch. Your pets and three Field Balls recover after each encounter.</small>
+    <small id="storageNote" hidden>Storage unavailable. Your collection lasts until you leave.</small>
+  </div>
 </dialog>
 <div class="layout">
 <aside id="profile" class="profile" aria-label="Profile">

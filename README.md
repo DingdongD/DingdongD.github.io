@@ -10,6 +10,12 @@ Explore a sunny pixel town with the arrow keys, WASD, or touch. Walk to a door o
 
 English-only profile with Times New Roman typography, light / dark themes, searchable publications, research experience, open-source projects and responsive / print layouts. This static site has no build dependencies. GitHub Pages serves the main branch root.
 
+## Meadow encounters
+
+Walk north or south through tall grass, or use **Explore grass**. Direct trips to buildings skip battles. Choose an elemental move (1), Soft Strike (2) or a Field Ball (3). Soft Strike keeps the wild pet at 1 HP or more. A Field Ball always catches a pet at 25 HP or less. Escape returns to town.
+
+**My pets** lets you switch partners. The collection and selected partner are saved locally in this browser. No account is required. The encounter rules and original sprite art are in meadow.js and meadow-art.js.
+
 ## Update content
 
 - content.js: publications, publisher PDF URLs, education, experience and projects.

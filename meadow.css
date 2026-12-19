@@ -1,0 +1,63 @@
+.wildGrass{position:absolute;pointer-events:none;image-rendering:pixelated;left:41.7%;width:11.6%;height:19%}
+.wildGrass.north{top:20%}
+.wildGrass.south{top:59%;width:10%;left:41.5%}
+[data-theme=dark] .wildGrass{filter:brightness(.76)}
+.ballIcon{width:23px;height:23px;vertical-align:middle;image-rendering:pixelated}
+#instructions button,#meadow button{font-weight:bold;border:2px solid #162c40;border-radius:7px;background:#fffbed;color:#172e3e;box-shadow:inset 0 -3px #0002,0 2px #112936;line-height:1.15;padding:7px 13px;transition:transform .1s}
+#instructions button{display:inline-flex;gap:6px;align-items:center;justify-content:center;height:40px;white-space:nowrap}
+#instructions #exploreGrass{background:#cbef88}
+#exploreGrass:before{content:"";width:19px;height:16px;background:#187045;clip-path:polygon(20% 100%,0 26%,36% 56%,46% 0,69% 52%,100% 20%,79% 100%)}
+#instructions #teamSize{color:#146b51}
+#instructions .desktop{margin-right:12px}
+#meadow{background:#fff9e6;color:#182f3d;border:4px solid #142c3a;width:min(720px,96vw);max-height:95dvh;max-width:96vw;line-height:1.2;font-family:"Times New Roman",Times,serif;color-scheme:light}
+#meadow::backdrop{background:#061f32b8;backdrop-filter:blur(3px)}
+#meadow header{background:#183746;display:flex;align-items:center;gap:14px;padding:8px 14px 10px;color:#fff8dc}
+#meadowTitle{font-size:1.32rem}
+#round{color:#ffdf78;border-left:1px solid #698587;padding-left:14px;font-weight:bold}
+#meadow #leaveFight{margin-left:auto;padding:7px 13px;background:#ffdb6d}
+.battleScene{position:relative;overflow:hidden;border-bottom:3px solid #173444}
+#field{display:block;width:100%;height:auto;image-rendering:pixelated}
+.plate{position:absolute;background:#fffde9;color:#162b3e;border:3px solid #172f3c;border-radius:10px 10px 10px 2px;box-shadow:0 3px #15352e88,inset 0 -4px #e4dfc3;padding:9px 13px 12px;width:39%;font-size:clamp(16px,3vw,22px);line-height:1.15}
+.plate em{float:right;color:white;font-size:.67em;padding:.25em .6em;border-radius:5px;font-weight:bold;font-style:normal}
+.plate>div{font-size:.72em;margin:4px 0 3px;font-weight:bold}
+.plate span{float:right;font-variant-numeric:tabular-nums}
+.plate .meter{background:#213947;border:2px solid #213947;border-radius:8px;overflow:hidden;margin:0}
+.meter i{display:block;height:8px;transition:width .3s;box-shadow:inset 0 -2px #1112}
+#foe{left:4%;top:9%}#ally{right:4%;bottom:8%}
+#line{margin:0;padding:12px 18px;min-height:3em;display:flex;align-items:center;font-size:1.1rem;font-weight:600}
+#moves,#finish{display:flex;gap:10px;padding:0 14px 16px}
+#moves button,#finish button{flex:1;min-width:0;padding:11px 2px 13px;font-size:1.17rem;background:#daecf4}
+#moves strong,#moves small{display:block}
+#moves strong{line-height:24px}
+#moves small{font-size:.83em;margin-top:3px;font-weight:normal}
+#meadow #throw,#meadow #recruit{background:#ffda6f}
+#meadow #skill{background:var(--element);color:white}
+#meadow button:disabled{cursor:default}
+#meadow #throw:disabled{filter:grayscale(.7)}
+#meadow button:enabled:hover,#instructions button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+#meadow button:enabled:active,#instructions button:active{transform:translateY(2px);box-shadow:none}
+#guide{text-align:center;padding:0 20px 18px}
+#guide p{margin:14px 0;font-size:1.08rem}
+#guide small{display:block;font-size:.94rem}
+#roster{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+#roster button{padding:5px 0 12px;background:color-mix(in srgb,var(--element) 13%,white)}
+#roster button[aria-pressed=true]{border-color:#0c7052;box-shadow:0 0 0 2px #31ac73,inset 0 -4px #81d29b}
+#roster strong,#roster small{display:block}#roster strong{font-size:1.13em}
+#roster img{width:min(94px,22vw,15vh);image-rendering:pixelated}
+#roster button:disabled img{filter:brightness(0) opacity(.39)}
+@media(max-width:960px){#instructions .desktop{display:none}}
+@media(max-width:540px){
+  #instructions{gap:6px}#instructions button{padding:5px 9px}
+  #meadow header{gap:7px;padding:6px 7px 8px}#meadowTitle{font-size:1.04rem}#round{padding-left:7px;font-size:.88rem}
+  #meadow #leaveFight{padding:8px 6px;font-size:.9rem}
+  .plate{width:46%;font-size:clamp(14px,4.4vw,19px);border-width:2px;padding:6px 7px 9px}
+  #foe{left:2.5%}#ally{right:2.5%}
+  .plate .meter{border-width:1px}.meter i{height:6px}
+  #line{font-size:1rem;min-height:3.75em;padding:8px 10px}
+  #moves,#finish{gap:5px;padding:0 6px 10px}
+  #moves button,#finish button{font-size:clamp(13px,4vw,17px);padding:8px 1px 10px}
+  #moves .ballIcon{width:17px;height:17px}
+  #guide{padding:0 10px 12px}#guide p{font-size:1rem}#guide small{font-size:.83rem}
+  #roster{gap:7px}#roster button{font-size:.86rem}
+}
+@media(max-height:530px) and (orientation:landscape){#meadow{width:min(590px,96vw)}#meadow header{padding:3px 8px 5px}#field{max-height:48dvh}#line{min-height:0;padding:5px 9px;font-size:.92rem}#moves button,#finish button{padding:4px 0 6px;font-size:1rem}.plate{font-size:16px;padding:4px 8px 7px}}

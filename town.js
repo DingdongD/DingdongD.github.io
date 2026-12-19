@@ -126,7 +126,7 @@
   }
   function frame(time){
     anim=0;
-    if(!held&&!route.length||dialog.open){paint();return}
+    if(!held&&!route.length||dialog.open||Meadow.open()){paint();return}
     if(time-last>=1000/58){
       last=time;
       const next=route.pop();
@@ -135,6 +135,7 @@
       if(open(x+dx,y+dy)){
         x+=dx;y+=dy;step++;
         $('.hello').hidden=true;
+        if(!goal&&Meadow.walk(x,y)){stop();paint();return}
         const p=nearby();
         if(p&&p!==exitFrom&&(!goal||goal===p)&&(!route.length||held)){
           exitFrom=p;enter(p);return;
@@ -151,6 +152,16 @@
     anim=requestAnimationFrame(frame);
   }
   let exitFrom=null;
+  $('#exploreGrass').onclick=()=>walk(95,y>50?21:84);
+  $('#myPets').onclick=()=>{stop();paint();Meadow.guide()};
+  window.render_game_to_text=()=>JSON.stringify({...Meadow.state(),room:dialog.open?$('#destination').textContent:null,player:{x,y,face,held,steps:route.length},coordinates:'200 x 100 from top left, +x right, +y down'});
+  window.advanceTime=ms=>{
+    for(let i=0;i<Math.round(ms*60/1000);i++){
+      if(Meadow.open())Meadow.step(1000/60);
+      else if(held||route.length){cancelAnimationFrame(anim);frame(last+18)}
+    }
+    last=performance.now();
+  };
   function run(){if(!anim)anim=requestAnimationFrame(frame)}
   view.addEventListener('click',e=>{
     if(e.target.closest('a'))return;
@@ -171,6 +182,7 @@
   window.addEventListener('blur',end);
   const key=e=>keys[e.key]||keys[e.key.toLowerCase()];
   window.addEventListener('keydown',e=>{
+    if(Meadow.open())return;
     const rect=view.getBoundingClientRect();
     if(dialog.open||e.altKey||e.metaKey||e.ctrlKey||e.target.closest('input,textarea,[contenteditable]')||rect.bottom<Math.min(innerHeight*.45,rect.height))return;
     const dir=key(e);
