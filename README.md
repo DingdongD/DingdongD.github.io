@@ -29,9 +29,15 @@ Walk north or south through tall grass, or use **Explore grass**. Direct trips t
 
 The [3D demo](hilbertflow.html) adapts [RKNN-HilbertFlow](https://github.com/DingdongD/RKNN-HilbertFlow/tree/aa209c179dabfdaa70fc5cff04375ae6e3905de8). The project license is included in the demo and preview source. The lazy-loaded office.js preview renders a subset of Office 29 using replayed selections and partition updates. The full demo includes three S3DIS scenes, saved segmentation predictions and recorded RK3588 measurements. It runs locally in the browser without a live inference service.
 
+## Publication archive
+
+Edit the `publications` array in `content.js`. Set `year` to the conference edition or journal publication year, even if the acceptance arrived earlier. The archive builds its year filters, counts and date range from these records. It sorts years newest first, preserves the order of entries within each year and labels future years as Upcoming.
+
+Link to a single year with [2026 publications](https://dingdongd.github.io/?year=2026#publications). When changing the data, update the version of `content.js` in `index.html` so returning visitors receive the new file.
+
 ## Publication links
 
-The 16 publications link to external sources. The repository hosts no paper PDFs. Fourteen entries link directly to PDFs on IEEE Xplore (11), ACM Digital Library (1), ACL Anthology (1) and OpenReview (1).
+Publication entries link to external sources including IEEE Xplore, ACM Digital Library, ACL Anthology and OpenReview. The repository hosts no paper PDFs.
 
 CurveExit (AAAI 2027) is marked PDF pending publication until an official publisher link is available.
 

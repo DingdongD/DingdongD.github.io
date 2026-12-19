@@ -6,8 +6,8 @@
   <meta name="description" content="Xuliang Yu, Ph.D. student at Zhejiang University. Research on efficient edge AI, compute-in-memory architectures, point cloud acceleration and mmWave radar.">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="pack.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=e2d3641ed239">
-  <script src="content.js?v=c61c20c5a2e1" defer></script><script src="app.js?v=53ce56bdc7a0" defer></script>
+  <link rel="stylesheet" href="style.css?v=ae1f9454d7aa">
+  <script src="content.js?v=c61c20c5a2e1" defer></script><script src="app.js?v=af645ea6b8f5" defer></script>
   <link rel="stylesheet" href="meadow.css?v=e1a13d5515ec">
   <script src="meadow-art.js?v=d4c154a236e4" defer></script>
   <script src="meadow.js?v=a5cf617ad2a2" defer></script>
@@ -104,10 +104,14 @@
       <article><div class="research-icon" aria-hidden="true">◎</div><h3>Multimodal edge systems</h3><p>Radar signal processing, human activity recognition and deployment optimization for vision-language-action models.</p></article>
     </div>
   </section>
-  <section class="section" id="publications"><div class="section-heading"><h2>Publications</h2><span class="section-label">2022 — 2027</span></div>
-    <p class="section-description">Journal and conference papers on AI architectures, efficient computing and intelligent perception.</p>
+  <section class="section" id="publications"><div class="section-heading"><h2>Publications</h2><span class="section-label" id="year-range"></span></div>
+    <div id="paper-years" role="group" aria-label="Filter by publication year"></div>
     <div class="publication-tools"><div class="filters" role="group" aria-label="Filter publications"><button class="active" data-filter="all" aria-pressed="true">All</button><button data-filter="architecture" aria-pressed="false">Architectures</button><button data-filter="perception" aria-pressed="false">Perception</button><button data-filter="systems" aria-pressed="false">Systems</button></div><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="paper-search" type="search" aria-label="Search publications" placeholder="Search title or venue…"></label></div>
-    <div id="paper-count" class="result-count" aria-live="polite"></div><div id="papers"></div>
+    <div class="paper-summary">
+      <span id="paper-count" class="result-count" role="status"></span>
+      <button id="reset-papers" hidden>Clear filters</button>
+    </div>
+    <div id="papers"></div>
     <noscript><p>Enable JavaScript to view the publication list and experience details. The profile and research summary remain available above.</p></noscript>
   </section>
   <section class="section" id="education"><div class="section-heading"><h2>Education</h2></div><div id="education-list" class="timeline"></div></section>
