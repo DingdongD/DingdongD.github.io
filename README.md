@@ -25,7 +25,7 @@ The [3D demo](hilbertflow.html) adapts [RKNN-HilbertFlow](https://github.com/Din
 
 ## Publication links
 
-The 15 publication entries use external publisher links only. No paper PDFs are hosted in this repository. Thirteen entries have official PDF links: 11 IEEE Xplore, 1 ACM Digital Library and 1 ACL Anthology. IEEE / ACM access depends on the publisher and the visitor's institutional access.
+The 16 publications link to external sources. The repository hosts no paper PDFs. Fourteen entries link directly to PDFs on IEEE Xplore (11), ACM Digital Library (1), ACL Anthology (1) and OpenReview (1).
 
 CurveExit (AAAI 2027) is marked PDF pending publication until an official publisher link is available.
 

@@ -26,7 +26,7 @@
       }
       if(p.pdfPending)meta.append(element('span','pdf-pending','PDF pending publication'));
       if(p.doi)meta.append(link('https://doi.org/'+p.doi,'DOI'));
-      else if(p.publication)meta.append(link(p.publication,p.program?'Conference program':'Publication'));
+      else if(p.publication)meta.append(link(p.publication,p.publicationLabel || (p.program?'Conference program':'Publication')));
       if(p.code)meta.append(link(p.code,'Code'));
       body.append(title,meta);item.append(venue,body);$('#papers').append(item);
     });

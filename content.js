@@ -2,6 +2,19 @@
 const siteContent = {
   "publications": [
     {
+      "title": "CUA-Sandbox: Efficient Environments for Computer-Use Reinforcement Learning",
+      "short": "CUA-Sandbox",
+      "venue": "ICLR",
+      "year": 2027,
+      "category": "systems",
+      "role": "Accepted · CCF-A",
+      "pdf": "https://openreview.net/pdf?id=RAVYLXJ1Ex",
+      "pdfKind": "openreview",
+      "publisher": "OpenReview",
+      "publication": "https://openreview.net/forum?id=RAVYLXJ1Ex",
+      "publicationLabel": "OpenReview"
+    },
+    {
       "title": "CurveExit: Hilbert-Guided Curve-to-Bit Pruning for Fast and Faithful Farthest Point Sampling",
       "short": "CurveExit",
       "venue": "AAAI",
