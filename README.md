@@ -16,6 +16,16 @@ Walk north or south through tall grass, or use **Explore grass**. Direct trips t
 
 **My pets** lets you switch partners. The collection and selected partner are saved locally in this browser. No account is required. The encounter rules and original sprite art are in meadow.js and meadow-art.js.
 
+## Visitor map
+
+The [visitor map](https://dingdongd.github.io/#visitors) uses a local pixel map and public [Abacus](https://v2.jasoncameron.dev/abacus/) counters. Each visible homepage load on the production domain increments the total and a daily counter in Hangzhou time. In-page navigation does not add views. Browsers requesting Do Not Track or Global Privacy Control read counts without increasing page views. These are approximate page loads. Public counters can be inflated, blocked or unavailable.
+
+Read a daily count at `https://abacus.jasoncameron.dev/get/dingdongd.github.io/atlas-v1-day-YYYY-MM-DD`. The total uses `atlas-v1-views`. No historical traffic was imported. Only visits after deployment can be counted.
+
+Selecting **Find my flag** contacts [Country.is](https://country.is/) for the visitor's public IP and approximate country or region. The address stays in memory on the page and is masked by default. Selecting **Add stamp** separately increments the corresponding public continent count. The page sends no raw IP, country, city or device identifier in the counter key. Network services receive the source IP of requests they serve.
+
+The land outline comes from [Natural Earth via World Atlas](https://github.com/topojson/world-atlas). The private star uses [approximate country centers](https://github.com/google/dspl/blob/master/samples/google/canonical/countries.csv) positioned on a stylized map. No GPS permissions are needed.
+
 ## Update content
 
 - content.js: publications, publisher PDF URLs, education, experience and projects.

@@ -12,6 +12,8 @@
   <script src="meadow-art.js?v=d4c154a236e4" defer></script>
   <script src="meadow.js?v=a5cf617ad2a2" defer></script>
   <script src="town.js?v=97167513ad2d" defer></script>
+  <link rel="stylesheet" href="atlas.css?v=ceb82f168992">
+  <script src="atlas.js?v=542f9999dfe4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +45,10 @@
       <button id="myPets"><img class="ballIcon" alt=""> My pets <span id="teamSize">1/6</span></button>
     </div>
     <div class="pad" aria-label="Movement controls"><button data-dir="left" aria-label="Walk left">◀</button><button data-dir="up" aria-label="Walk up">▲</button><button data-dir="down" aria-label="Walk down">▼</button><button data-dir="right" aria-label="Walk right">▶</button></div>
-    <a class="leave" href="#about">Academic profile <span>↓</span></a>
+    <div class="town-links">
+      <a class="atlas-link" href="#visitors"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M17 6l-3 8-8 4 4-9z" fill="#ffbf47"/><path d="M10 9l4 5"/></svg> Visitor map</a>
+      <a class="leave" href="#about">Academic profile <span>↓</span></a>
+    </div>
   </div>
   <div id="hint" role="status" hidden></div>
 </section>
@@ -147,6 +152,53 @@
     <li><span>Undergraduate Academic Excellence Scholarships</span><span class="muted">Four consecutive years</span></li>
     <li><span>National College Student Mathematical Modeling Competition</span><span class="muted">Second Prize</span></li>
   </ul></section>
+  <section class="section" id="visitors" aria-labelledby="atlas-title">
+    <div class="section-heading"><h2 id="atlas-title">Visitor map</h2><a href="#town" class="atlas-back">Back to town ↑</a></div>
+    <div class="atlas-book">
+      <div class="atlas-bar">
+        <div class="atlas-log"><span aria-hidden="true">✦</span> Expedition log</div>
+        <div class="atlas-stats" aria-live="polite">
+          <span>Page views <b id="atlas-total">—</b></span>
+          <span title="Today in Hangzhou (UTC+8)">Today <b id="atlas-today">—</b></span>
+          <span>Stamps <b id="atlas-stamps">—</b></span>
+        </div>
+      </div>
+      <div class="chart-sea">
+        <img src="atlas.png?v=3ff150c94e42" width="432" height="202" loading="lazy" alt="Pixel world map with the home flag in Hangzhou. Stamps are listed below.">
+        <svg class="atlas-routes" viewBox="0 0 432 202" aria-hidden="true"></svg>
+        <span class="home-flag" title="Home · Hangzhou" role="img" aria-label="Home in Hangzhou"></span>
+        <span id="your-flag" hidden>★</span>
+        <svg class="atlas-compass" viewBox="0 0 60 64" aria-hidden="true">
+          <circle cx="30" cy="34" r="18" fill="#174967" stroke="#ffeb9a" stroke-width="2"/>
+          <path d="M30 10l5 19 19 5-19 5-5 19-5-19-19-5 19-5z" fill="#fff6c3"/>
+          <path d="M30 10l5 19-5 5-5-5z" fill="#ff7047"/><path d="M30 34l5 5-5 19zM30 34l-5 5-19-5z" fill="#c69840"/>
+          <circle cx="30" cy="34" r="3" fill="#20394b"/><text x="30" y="10" text-anchor="middle" stroke="none" fill="#fff7cb" font-size="11" font-weight="bold">N</text>
+        </svg>
+      </div>
+      <div id="atlas-regions" aria-label="Explorer stamps by continent"></div>
+      <details id="atlas-week">
+        <summary>View log · Last 7 days</summary>
+        <div id="day-bars" aria-live="polite"></div>
+        <small>Page views by day in Hangzhou (UTC+8). Tracking began on 23 Dec 2026.</small>
+      </details>
+      <div class="passport">
+        <div class="stamp-copy">
+          <h3>Stamp your passport</h3>
+          <p id="atlas-note">Let Country.is locate your IP. Your address stays off the public map. Adding a continent stamp is optional.</p>
+          <div id="my-stop" hidden><strong id="my-country"></strong> · <span id="my-ip"></span> <button id="reveal-ip">Show IP</button></div>
+          <p id="atlas-message" role="status"></p>
+        </div>
+        <button id="locate-me" aria-describedby="atlas-note">Find my flag</button>
+        <button id="stamp-me" hidden>Add stamp</button>
+      </div>
+    </div>
+    <details class="atlas-details">
+      <summary>How this map works</summary>
+      <p>The home flag marks Hangzhou. Page views count loads of this homepage since the map launched. Today follows Hangzhou time (UTC+8). A dash means the count is unavailable. Stamps count voluntary check-ins, one per page load.</p>
+      <p><a href="https://v2.jasoncameron.dev/abacus/" rel="noreferrer" target="_blank">Abacus</a> receives counter requests. Choose Find my flag to let <a href="https://country.is/" rel="noreferrer" target="_blank">Country.is</a> estimate your country or region from your IP. Both services can see the network address of requests sent to them. This site keeps your IP in memory only. Adding a stamp increments a public continent counter. A VPN can change your result.</p>
+      <p>Map adapted from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>. Markers are approximate.</p>
+    </details>
+  </section>
   <section id="contact" class="contact section"><div><p class="eyebrow">LET’S CONNECT</p><h2>Interested in efficient AI systems?</h2><p>I welcome conversations on AI accelerators, in-memory computing and multimodal perception.</p></div><a href="mailto:xuliang_0912@zju.edu.cn" class="contact-button">Get in touch</a></section>
   <footer><span>© 2026 Xuliang Yu</span><span>Last updated December 2026</span></footer>
 </main></div>
